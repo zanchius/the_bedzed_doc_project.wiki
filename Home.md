@@ -1,6 +1,6 @@
 # Welcome to the BedZed Documentation Project!
 
-# This effort is divided into the following projects:
+### This effort is divided into the following projects:
 
 <p>Civil - The Contruction, Masonry and Structural aspects of BedZed.
 <p>Architectural - The Design choices and the reasons behind them.
